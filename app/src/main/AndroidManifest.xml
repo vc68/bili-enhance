@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="false"
+        android:hasCode="true"
+        android:label="哔哩哔哩增强">
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="拦截PCDN强制官方CDN + 延长预缓冲（适用 B站 7.4.0）" />
+        <meta-data android:name="xposedminversion" android:value="93" />
+    </application>
+</manifest>
