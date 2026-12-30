@@ -8,3 +8,6 @@ captures/
 .cxx/
 *.apk
 !交付/*.apk
+# 仓库自带签名密钥要跟踪，忽略其他零散 keystore
+*.keystore
+!keystore/debug.keystore

@@ -47,7 +47,8 @@ bili-enhance/
 sdk.dir=/path/to/Android/Sdk
 ```
 
-> release 变体使用 debug 签名，便于直接安装测试。
+> release 变体使用仓库自带 `keystore/debug.keystore` 签名（alias `androiddebugkey`，密码 `android`），本地与 GitHub Actions 打出来的包签名一致（证书 SHA-256 `43805eab87e002fd16baa70eb1389459e80ed04fd40e29d8934e886faa4090b4`），可直接覆盖安装。
+> **勿重新生成 keystore、勿改包名 `com.local.biliprobe`**，否则已安装用户只能卸载重装。
 
 ---
 
